@@ -3,7 +3,7 @@
 
 Early Warning System & Off-Grid Navigation MVP.
 
-🔗 **Live Demo:** https://atmosyncen.streamlit.app
+🔗 **Live Demo:** https://sturdy-octo-two.vercel.app
 
 ## ⚡ Progressive Web App (PWA) & Offline Telemetry Engine
 
