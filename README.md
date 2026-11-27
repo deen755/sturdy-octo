@@ -1,5 +1,5 @@
 # sturdy-octo
-# MARTHA EN
+# MARTHA Emergency Network
 
 Early Warning System & Off-Grid Navigation MVP.
 
