@@ -12,9 +12,9 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 # --- Page Configuration ---
-st.set_page_config(page_title="AtmoSync Emergency Network", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(page_title="MARTHA Emergency Network", layout="wide", initial_sidebar_state="collapsed")
 st.set_page_config(
-    page_title="AtmoSync Emergency Network",
+    page_title="MARTHA Emergency Network",
     layout="wide",
     initial_sidebar_state="collapsed",
 )
